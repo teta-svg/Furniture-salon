@@ -31,7 +31,7 @@ namespace FurnitureSalon.xUnit
                 IdClientNavigation = new Client
                 {
                     ClientType = "Физическое лицо",
-                    Phone = "+79990000000",
+                    Phone = "89990000000",
                     PhysicalClient = new PhysicalClient
                     {
                         Surname = surname,
@@ -70,7 +70,7 @@ namespace FurnitureSalon.xUnit
                 Client = new ClientDto
                 {
                     ClientType = "Физическое лицо",
-                    Phone = "+79990000000",
+                    Phone = "89990000000",
                     PhysicalClient = new PhysicalClientDto
                     {
                         Surname = "Иванов",
